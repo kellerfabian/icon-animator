@@ -1,0 +1,143 @@
+.icon-browser {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #1e1e2e;
+  border-radius: 12px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.browser-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.browser-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #cdd6f4;
+}
+
+.icon-count {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #6c7086;
+}
+
+.browser-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 2px solid #313244;
+  border-radius: 8px;
+  background: #181825;
+  color: #cdd6f4;
+  font-size: 0.875rem;
+  transition: border-color 0.2s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #89b4fa;
+}
+
+.search-input::placeholder {
+  color: #6c7086;
+}
+
+.library-select {
+  padding: 10px 14px;
+  border: 2px solid #313244;
+  border-radius: 8px;
+  background: #181825;
+  color: #cdd6f4;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.library-select:focus {
+  outline: none;
+  border-color: #89b4fa;
+}
+
+.icons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+  gap: 8px;
+  overflow-y: auto;
+  padding-right: 8px;
+  flex: 1;
+}
+
+.icons-grid::-webkit-scrollbar {
+  width: 6px;
+}
+
+.icons-grid::-webkit-scrollbar-track {
+  background: #181825;
+  border-radius: 3px;
+}
+
+.icons-grid::-webkit-scrollbar-thumb {
+  background: #313244;
+  border-radius: 3px;
+}
+
+.icons-grid::-webkit-scrollbar-thumb:hover {
+  background: #45475a;
+}
+
+.icon-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px 8px;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  background: #181825;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.icon-item:hover {
+  background: #313244;
+  border-color: #45475a;
+  transform: translateY(-2px);
+}
+
+.icon-item.selected {
+  background: #313244;
+  border-color: #89b4fa;
+  box-shadow: 0 0 20px rgba(137, 180, 250, 0.2);
+}
+
+.icon-preview {
+  font-size: 1.5rem;
+  color: #cdd6f4;
+  transition: color 0.2s;
+}
+
+.icon-item:hover .icon-preview,
+.icon-item.selected .icon-preview {
+  color: #89b4fa;
+}
+
+.icon-name {
+  font-size: 0.65rem;
+  color: #6c7086;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  max-width: 100%;
+}
